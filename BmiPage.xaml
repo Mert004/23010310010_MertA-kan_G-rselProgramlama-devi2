@@ -1,0 +1,31 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Odev2Proje.BmiPage"
+             Title="Vücut Kitle İndeksi">
+
+    <VerticalStackLayout Spacing="20" Padding="20" VerticalOptions="Center">
+        <Label Text="VKİ Hesaplama" FontSize="24" HorizontalOptions="Center" FontAttributes="Bold"/>
+        <Label Text="Vki = kg / (boy * boy)" HorizontalOptions="Center" TextColor="Orange" FontSize="18"/>
+
+        <Label Text="Kilonuz (KG):" />
+        <StackLayout Orientation="Horizontal">
+            <Label x:Name="lblKilo" Text="70" WidthRequest="50" FontAttributes="Bold"/>
+            <Slider x:Name="sliderKilo" Minimum="30" Maximum="200" Value="70" 
+                    HorizontalOptions="FillAndExpand" ValueChanged="OnSliderValueChanged"/>
+        </StackLayout>
+
+        <Label Text="Boyunuz (cm):" />
+        <StackLayout Orientation="Horizontal">
+            <Label x:Name="lblBoy" Text="170" WidthRequest="50" FontAttributes="Bold"/>
+            <Slider x:Name="sliderBoy" Minimum="100" Maximum="250" Value="170" 
+                    HorizontalOptions="FillAndExpand" ValueChanged="OnSliderValueChanged"/>
+        </StackLayout>
+
+        <Frame BackgroundColor="#333333" Margin="0,30,0,0" Padding="20">
+            <VerticalStackLayout>
+                <Label x:Name="lblSonucVki" Text="VKİ: 24.22" FontSize="22" HorizontalOptions="Center" TextColor="Orange"/>
+                <Label x:Name="lblDurum" Text="Normal" FontSize="20" HorizontalOptions="Center" FontAttributes="Bold"/>
+            </VerticalStackLayout>
+        </Frame>
+    </VerticalStackLayout>
+</ContentPage>

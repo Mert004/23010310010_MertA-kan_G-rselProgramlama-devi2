@@ -1,0 +1,40 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Odev2Proje.MainPage"
+             Title="Ana Sayfa">
+
+    <VerticalStackLayout Spacing="20" Padding="30" VerticalOptions="Center">
+
+        <Image Source="profil.png"
+               HeightRequest="200"
+               WidthRequest="200"
+               Aspect="AspectFill"
+               HorizontalOptions="Center">
+            <Image.Clip>
+                <EllipseGeometry Center="100,100" RadiusX="100" RadiusY="100" />
+            </Image.Clip>
+        </Image>
+
+        <Label Text="Mert Aşkan"
+               FontSize="24"
+               FontAttributes="Bold"
+               HorizontalOptions="Center" />
+
+        <Label Text="Bartın Üniversitesi"
+               FontSize="18"
+               HorizontalOptions="Center"
+               TextColor="{StaticResource SecondaryTextColor}"/>
+
+        <Label Text="Bilgisayar Mühendisliği"
+               FontSize="18"
+               HorizontalOptions="Center"
+               TextColor="{StaticResource SecondaryTextColor}"/>
+
+        <Label Text="BSM352 - ÖDEV 2"
+               FontSize="20"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               Margin="0,20,0,0"
+               TextColor="{StaticResource PrimaryColor}"/>
+    </VerticalStackLayout>
+</ContentPage>

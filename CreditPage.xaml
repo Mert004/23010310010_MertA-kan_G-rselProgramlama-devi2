@@ -1,0 +1,44 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Odev2Proje.CreditPage"
+             Title="Kredi Hesaplama">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="20">
+            <Label Text="Kredi Hesaplama" FontSize="22" FontAttributes="Bold" HorizontalOptions="Center"/>
+
+            <Label Text="Kredi Türü:" />
+            <Picker x:Name="pickerKrediTuru" Title="Seçiniz">
+                <Picker.Items>
+                    <x:String>İhtiyaç Kredisi</x:String>
+                    <x:String>Konut Kredisi</x:String>
+                    <x:String>Taşıt Kredisi</x:String>
+                    <x:String>Ticari Kredi</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label Text="Kredi Tutarı (TL):" />
+            <Entry x:Name="entryTutar" Keyboard="Numeric" Placeholder="Örn: 10000" />
+
+            <Label Text="Faiz Oranı (%):" />
+            <Entry x:Name="entryFaiz" Keyboard="Numeric" Placeholder="Örn: 1.39" />
+
+            <Label Text="Vade (Ay):" />
+            <StackLayout Orientation="Horizontal" Spacing="10">
+                <Label Text="{Binding Source={x:Reference sliderVade}, Path=Value, StringFormat='{0:F0}'}" 
+                       FontSize="18" FontAttributes="Bold" WidthRequest="40"/>
+                <Slider x:Name="sliderVade" Minimum="1" Maximum="120" Value="12" HorizontalOptions="FillAndExpand" />
+            </StackLayout>
+
+            <Button Text="Hesapla" Clicked="OnHesaplaClicked" Margin="0,10,0,10"/>
+
+            <Frame BackgroundColor="#333333" CornerRadius="10" Padding="15">
+                <VerticalStackLayout Spacing="5">
+                    <Label x:Name="lblAylikTaksit" Text="Aylık Taksit: 0 TL" />
+                    <Label x:Name="lblToplamOdeme" Text="Toplam Ödeme: 0 TL" />
+                    <Label x:Name="lblToplamFaiz" Text="Toplam Faiz: 0 TL" />
+                </VerticalStackLayout>
+            </Frame>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

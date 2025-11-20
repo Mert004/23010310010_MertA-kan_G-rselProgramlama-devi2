@@ -1,0 +1,22 @@
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:local="clr-namespace:Odev2Proje"
+       x:Class="Odev2Proje.AppShell"
+       FlyoutBackgroundColor="#2D2D2D">
+    <FlyoutItem Title="Ana Sayfa" Icon="home.png">
+        <ShellContent ContentTemplate="{DataTemplate local:MainPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Kredi Hesaplama" Icon="calculator.png">
+        <ShellContent ContentTemplate="{DataTemplate local:CreditPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Vücut Kitle İndeksi" Icon="body.png">
+        <ShellContent ContentTemplate="{DataTemplate local:BmiPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Renk Seçici" Icon="palette.png">
+        <ShellContent ContentTemplate="{DataTemplate local:ColorPage}" />
+    </FlyoutItem>
+
+</Shell>

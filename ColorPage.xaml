@@ -1,0 +1,27 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Odev2Proje.ColorPage"
+             Title="Renk Seçici">
+
+    <Grid x:Name="mainGrid">
+        <Frame BackgroundColor="#2D2D2D" CornerRadius="20" Margin="20" VerticalOptions="Center">
+            <VerticalStackLayout Spacing="15">
+                <Label Text="Renk Seçici" FontSize="22" HorizontalOptions="Center" FontAttributes="Bold"/>
+
+                <Label Text="Kırmızı:" TextColor="Red"/>
+                <Slider x:Name="sliderRed" Maximum="255" ValueChanged="OnColorChanged"/>
+
+                <Label Text="Yeşil:" TextColor="Green"/>
+                <Slider x:Name="sliderGreen" Maximum="255" ValueChanged="OnColorChanged"/>
+
+                <Label Text="Mavi:" TextColor="Blue"/>
+                <Slider x:Name="sliderBlue" Maximum="255" ValueChanged="OnColorChanged"/>
+
+                <Label x:Name="lblHex" Text="#000000" FontSize="18" HorizontalOptions="Center"/>
+
+                <Button Text="Kodu Kopyala" Clicked="OnCopyClicked"/>
+                <Button Text="Rastgele Renk" Clicked="OnRandomClicked" BackgroundColor="#492F99"/>
+            </VerticalStackLayout>
+        </Frame>
+    </Grid>
+</ContentPage>
